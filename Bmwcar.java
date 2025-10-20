@@ -9,7 +9,7 @@ public class Bmwcar {
     String model = "3060ss";
     boolean motor;
     boolean light;
-    boolean ac;  // التكييف
+    boolean ac;  
 
     public Bmwcar(int speed, int weight, String model) {
         this.speed = speed;
@@ -51,4 +51,5 @@ public class Bmwcar {
         System.out.println("AC: " + (ac ? "ON" : "OFF"));
     }
 }
+
 
